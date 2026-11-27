@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Likitha L👋
 
-<!--
-**liki-58/liki-58** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year BCA student, aspiring Data Analyst, based in Bengaluru, India.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- Learning SQL, Excel, Python (Pandas) and Power BI
+- Building data analysis projects with real datasets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+**Languages & Tools:** SQL · Python · Excel · Power BI
+**Concepts:** Data cleaning · Data visualization · Exploratory data analysis
+
+## 📂 Projects
+Projects will appear here as I build them. Check my pinned repositories above.
+
+## 📫 Connect with me
+- LinkedIn: [www.linkedin.com/in/likithal582006]
+- Email: likithaliki1235@gmail.com
+
+⭐ Open to Data Analyst and Junior Analyst opportunities.
